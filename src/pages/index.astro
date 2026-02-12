@@ -1,19 +1,130 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
-</Layout>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyminds | Connecting Ideas. Delivering Success</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f9ff;
+      color: #0b2545;
+    }
+    header {
+      background: linear-gradient(135deg, #0b4db8, #1fa2ff);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      opacity: 0.95;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .about {
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .logistics { border-top: 6px solid #1fa2ff; }
+    .nylon { border-top: 6px solid #00bcd4; }
+    .palm { border-top: 6px solid #e53935; }
+    .laundry { border-top: 6px solid #1565c0; }
+    .supermarket { border-top: 6px solid #2e7d32; }
+    .trading { border-top: 6px solid #7b1fa2; }
+
+    footer {
+      background: #0b2545;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer p { opacity: 0.9; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SKYMINDS</h1>
+  <p>Connecting Ideas. Delivering Success.</p>
+</header>
+
+<section class="about">
+  <h2>About Skyminds</h2>
+  <p>
+    Skyminds is a diversified business group delivering smart solutions across logistics,
+    manufacturing, agriculture, retail, services, and digital trading. We combine vision,
+    innovation, and execution to build value-driven enterprises.
+  </p>
+</section>
+
+<section>
+  <h2 style="text-align:center; margin-bottom:40px;">Our Business Sectors</h2>
+  <div class="services">
+    <div class="card logistics">
+      <h3>Logistics & Distribution</h3>
+      <p>Efficient movement of goods with reliability, speed, and nationwide reach.</p>
+    </div>
+    <div class="card nylon">
+      <h3>Nylon & Tissue Production</h3>
+      <p>High-quality packaging nylon and hygienic tissue products for homes and businesses.</p>
+    </div>
+    <div class="card palm">
+      <h3>Palm Oil Production</h3>
+      <p>Sustainable processing and supply of premium palm oil products.</p>
+    </div>
+    <div class="card laundry">
+      <h3>Laundry Services</h3>
+      <p>Professional washing, ironing, and fabric care services.</p>
+    </div>
+    <div class="card supermarket">
+      <h3>Supermarket</h3>
+      <p>Quality groceries and household items at affordable prices.</p>
+    </div>
+    <div class="card trading">
+      <h3>Online Trading Platform</h3>
+      <p>Digital trading solutions connecting buyers, sellers, and opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Skyminds. All Rights Reserved.</p>
+  <p>Built with vision. Powered by innovation.</p>
+</footer>
+
+</body>
+</html>
